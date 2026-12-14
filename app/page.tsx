@@ -20,7 +20,7 @@ export default function Home() {
       <Discover />
       <CtaBand
         title="Ready to experience sound healing for yourself?"
-        sub="Free live webinar · 3 December 2026 · 11 AM – 12 PM IST"
+        sub="Free live webinar · 22 December 2026 · 11 AM – 12 PM IST"
       />
       <WalkAway />
       <WhoCanJoin />
