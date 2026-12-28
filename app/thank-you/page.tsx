@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: "You're registered! | Sound Healing: Myths and Facts",
-  description: 'Your spot is confirmed for the free live webinar on 22 December 2026 at 11 AM IST.',
+  description: 'Your spot is confirmed for the free live webinar on 10 January 2027 at 11 AM IST.',
   robots: { index: false, follow: false },
 };
 
@@ -84,7 +84,7 @@ export default function ThankYouPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-amber mb-4">What to do next</p>
               <ol className="flex flex-col gap-3">
                 {[
-                  'Save 22 December 2026, 11 AM IST in your calendar',
+                  'Save 10 January 2027, 11 AM IST in your calendar',
                   'Look out for the joining link on your email & WhatsApp',
                   'Join 5 minutes early for the best experience',
                 ].map((step, i) => (

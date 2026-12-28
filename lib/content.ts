@@ -2,15 +2,15 @@ export const HOST = 'Keertie G Sujnaniii';
 export const CTA_LABEL = 'Reserve my free spot';
 
 export const EVENT = {
-  date: '22 December 2026',
-  dateShort: '22 Dec 2026',
+  date: '10 January 2027',
+  dateShort: '10 Jan 2027',
   time: '11 AM – 12 PM IST',
   format: 'Live online, free',
 };
 
 export const INFO_BAND = [
   'Free live webinar',
-  '22 December 2026',
+  '10 January 2027',
   '11 AM – 12 PM IST',
   'Live online',
   'Mini sound journey',

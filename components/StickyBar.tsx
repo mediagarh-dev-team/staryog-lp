@@ -24,7 +24,7 @@ export default function StickyBar() {
             Ready to experience sound healing for yourself?
           </p>
           <p className="hidden text-base font-medium text-[#3a2352] sm:block">
-            Free live webinar · 22 December 2026 · 11 AM – 12 PM IST
+            Free live webinar · 10 January 2027 · 11 AM – 12 PM IST
           </p>
         </div>
         <CtaButton
